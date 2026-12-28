@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-27T16:09:29Z",
+ "fetched_at": "2026-12-28T19:59:49Z",
  "sources": [
   {
    "name": "Senior Housing News",
@@ -33,7 +33,7 @@
    "name": "KFF Health News",
    "url": "https://kffhealthnews.org/topics/aging/feed/",
    "ok": true,
-   "count": 2,
+   "count": 1,
    "error": ""
   },
   {
@@ -251,12 +251,6 @@
    "link": "https://kffhealthnews.org/aging/dementia-supplements-brain-memory-unproven-older-people-rfk-oz-fda-neuroscience/",
    "source": "KFF Health News",
    "published": "2026-12-15T10:00:00Z"
-  },
-  {
-   "title": "First Responders Note More Calls About People With Dementia and Nowhere To Go",
-   "link": "https://kffhealthnews.org/aging/dementia-crisis-response-involuntary-commitment-alzheimers-montana/",
-   "source": "KFF Health News",
-   "published": "2026-12-14T10:00:00Z"
   }
  ]
 }
